@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 150%;
+}
+
+header {
+    background-color: #4CAF50;
+}
+
+nav {
+    background-color: #333;
+    display: inline-block;
+    width: 80%;
+}
+
+nav img {
+    width: 10%;
+}
+
+main {
+    background-color: #f4f4f4;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+}
+
+/* 3. Nhận xét (comment) kiểu dáng cũ của li */
+/* li {
+    display: inline-block;
+    width: 150px;
+} 
+*/
+
+/* Cho các mục menu nằm ngang để dễ nhìn */
+nav li {
+    display: inline;
+    margin-right: 10px;
+}
+
+nav a { color: white; text-decoration: none; }
+
+h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: white;
+}
+
+/* 4. Lớp Grid: 2 cột, mỗi cột ~40% */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    /* Điều chỉnh khoảng cách và căn lề */
+    justify-content: center; 
+    align-items: start;
+    row-gap: 20px;
+    column-gap: 5%;
+}
+
+/* 5. Chỉ tạo kiểu cho hình ảnh trong lớp grid rộng 100% */
+.grid img {
+    width: 100%;
+}
+
+/* 6. Lớp Flex */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; /* Bạn có thể đổi thành space-between hoặc center tùy ảnh chụp màn hình của bạn */
+    padding: 20px;
+}
+
+/* CSS cho liên kết nhảy (Skip link) để nó ẩn đi và chỉ hiện khi nhấn Tab */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #bf1722;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+}
+.skip-link:focus {
+    top: 0;
+}
